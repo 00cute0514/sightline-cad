@@ -1,0 +1,41 @@
+# Sky's The Limit 2026 hackathon data: proprietary & licensed, MUST NOT be committed
+stl-hackathon-2026-grid-starter/
+grid-starter/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.sqlite3
+*.duckdb
+meta/
+series.csv
+data/raw/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Web build artifacts (dist is built cleanly; node_modules never committed)
+web/node_modules/
+node_modules/
+*.tsbuildinfo
+
+# JetBrains PyCharm user-local state (keep shared .idea project/runConfigs/inspections committed!)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/inspectionResults/
+
+# Logs & temporary files
+*.log
+_logs/
+_tmp/
+.DS_Store
+Thumbs.db

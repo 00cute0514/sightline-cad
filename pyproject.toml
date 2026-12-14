@@ -1,0 +1,20 @@
+[project]
+name = "sightline-val-pipeline"
+version = "1.0.0"
+description = "VALORANT tactical scouting, utility placement, Operator timing & anti-strat pipeline for Sightline CAD"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26.0",
+  "zstandard>=0.22.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["pipeline/tests"]
+pythonpath = ["."]
